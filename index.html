@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loto 7 - Statistika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Loto 7</h1>
+        <p>Statistika i analiza dosadašnjih izvlačenja</p>
+
+        <nav>
+            <a href="#pocetna">Početna</a>
+            <a href="#statistika">Statistika</a>
+            <a href="#parovi">Parovi i trojke</a>
+            <a href="#generator">Generator</a>
+            <a href="#rezultati">Rezultati</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="pocetna">
+            <h2>Dobrodošli na Loto 7 statistiku</h2>
+            <p>Pregled izvlačenja, učestalosti brojeva i statističkih podataka.</p>
+
+            <div class="kartice">
+                <div class="kartica">
+                    <h3>Broj izvlačenja</h3>
+                    <p id="broj-izvlacenja">0</p>
+                </div>
+
+                <div class="kartica">
+                    <h3>Broj različitih brojeva</h3>
+                    <p id="broj-brojeva">35</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="statistika">
+            <h2>Statistika brojeva</h2>
+
+            <h3>Učestalost svih brojeva</h3>
+            <div class="tablica">
+                <table id="tablica-ucestalosti">
+                    <thead>
+                        <tr>
+                            <th>Broj</th>
+                            <th>Broj pojavljivanja</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div class="kartice">
+                <div class="kartica">
+                    <h3>Najčešći brojevi</h3>
+                    <ol id="najcesci-brojevi"></ol>
+                </div>
+
+                <div class="kartica">
+                    <h3>Najrjeđi brojevi</h3>
+                    <ol id="najrjedi-brojevi"></ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="parovi">
+            <h2>Najčešći parovi i trojke</h2>
+
+            <div class="kartice">
+                <div class="kartica">
+                    <h3>Najčešći parovi</h3>
+                    <ol id="najcesci-parovi"></ol>
+                </div>
+
+                <div class="kartica">
+                    <h3>Najčešće trojke</h3>
+                    <ol id="najcesce-trojke"></ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="generator">
+            <h2>Generator kombinacija</h2>
+            <p>Odaberi koliko kombinacija želiš generirati.</p>
+
+            <input type="number" id="broj-kombinacija" min="1" max="100" value="5">
+
+            <button id="gumb-generator">Generiraj kombinacije</button>
+
+            <div id="generirane-kombinacije"></div>
+        </section>
+
+        <section id="rezultati">
+            <h2>Dosadašnja izvlačenja</h2>
+
+            <div class="tablica">
+                <table id="tablica-rezultata">
+                    <thead>
+                        <tr>
+                            <th>Datum</th>
+                            <th>Kolo</th>
+                            <th>Izvučeni brojevi</th>
+                            <th>Dodatni broj</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Loto 7 - Statistički mini-projekt</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
